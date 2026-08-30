@@ -1,0 +1,10 @@
+<?php
+echo(pi())."<br>";
+echo(min(1,4,5))."<br>";
+echo(max(13,21,11,34))."<br>";
+echo(abs(-12))."<br>";
+echo(sqrt(24))."<br>";
+echo(round(4.124))."<br";
+echo(rand())."<br>";
+echo(rand(3,9))."<br>";
+?>
